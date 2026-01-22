@@ -1,0 +1,5 @@
+{
+  "name": "EstateIntel - 房产智能化情报与控盘系统",
+  "description": "基于大数据抓取与AI算法的房产情报决策引擎，提供房源异动监控、漏盘挖掘及价格竞争力分析功能。",
+  "requestFramePermissions": []
+}
